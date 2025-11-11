@@ -1,0 +1,171 @@
+/* Modern, elegant dark hero with overlay */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+:root {
+    --accent: #2563eb;
+    --muted: #cbd5e1
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #fff
+}
+
+.hero {
+    min-height: 100vh;
+    background: url('/images/generated-image.png') center/cover no-repeat fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 48px;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(2, 6, 23, 0.6), rgba(2, 6, 23, 0.6));
+    backdrop-filter: blur(2px)
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 980px;
+    padding: 24px
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 2px;
+    letter-spacing: 1px
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.countdown {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.count-box {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    padding: 20px 28px;
+    min-width: 88px
+}
+
+.count-box span {
+    display: block;
+    font-size: 30px;
+    font-weight: 600
+}
+
+.count-box small {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--muted)
+}
+
+.form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 18px
+}
+
+input[type=email] {
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: none;
+    width: 400px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    outline: none
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer
+}
+
+button:hover {
+    filter: brightness(.95)
+}
+
+.lead {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 20px;
+    margin-top: 25px
+}
+
+/* === Social Media Links === */
+.social-links {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-links a {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  font-size: 18px;
+}
+
+.social-links a:hover {
+  background-color: #007bff; /* or your theme color */
+  color: white;
+  transform: scale(1.1);
+}
+
+
+
+footer {
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 13px
+}
+
+
+@media (max-width:720px) {
+    h1 {
+        font-size: 40px
+    }
+
+    .countdown {
+        flex-wrap: wrap
+    }
+
+    input[type=email] {
+        width: 200px
+    }
+}
